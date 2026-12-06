@@ -1,5 +1,5 @@
 {
- "version": "3.0.7",
+ "version": "3.0.8",
  "updatedAt": "2026-12-06",
  "name": "NadyMods",
  "tagline": "Premium mods & apps",
@@ -136,7 +136,7 @@
   },
   {
    "id": "youtube",
-   "name": "YouTube",
+   "name": "YouTube Premium",
    "packageName": "com.youtube",
    "developer": "NadyMods",
    "tagline": "Premium Unlocked",
@@ -187,12 +187,11 @@
      "version": "1.0.0",
      "date": "2026-12-06",
      "notes": [
-      "Published from the owner workspace.",
-      "Download redirects to the owner’s HTTPS link."
+      "First release published from the NadyMods owner workspace."
      ]
     }
    ]
   }
  ],
- "publishedAt": "2026-12-06T11:36:16.060Z"
+ "publishedAt": "2026-12-06T11:37:02.466Z"
 }
