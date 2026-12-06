@@ -1,5 +1,5 @@
 {
- "version": "3.0.2",
+ "version": "3.0.3",
  "updatedAt": "2026-12-06",
  "name": "NadyMods",
  "tagline": "Premium mods & apps",
@@ -7,7 +7,6 @@
  "branding": {
   "storeName": "NadyMods",
   "tagline": "Premium mods & apps",
-  "logoUrl": "",
   "accent": "#7c6cff",
   "contactEmail": "curators@raitmo.store",
   "splashTagline": "PREMIUM MODS & APPS",
@@ -77,7 +76,7 @@
   {
    "id": "capcut-premium",
    "name": "Capcut Premium",
-   "packageName": "com.openai.chatgpt",
+   "packageName": "com.lemon",
    "developer": "NadyMods",
    "tagline": "Best For Video Editing ",
    "description": "🌟 Premium Unlocked \n🌟 All Effects Working \n🌟 Templates Working \n🌟 Works Without VPN\n",
@@ -89,6 +88,7 @@
    "minAndroid": "Android 8.0+",
    "updatedAt": "2026-12-06",
    "releaseDate": "2026-12-06",
+   "icon": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/media/694b32e418aa173ee3be.png",
    "glyph": "sparkles",
    "accent": "#7c6cff",
    "accentSoft": "#7c6cff22",
@@ -129,9 +129,8 @@
       "Initial release."
      ]
     }
-   ],
-   "icon": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/media/694b32e418aa173ee3be.png"
+   ]
   }
  ],
- "publishedAt": "2026-12-06T11:05:47.233Z"
+ "publishedAt": "2026-12-06T11:09:16.294Z"
 }
