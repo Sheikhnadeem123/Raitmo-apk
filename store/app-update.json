@@ -1,11 +1,11 @@
 {
  "package": "com.raitmo.store",
- "versionCode": 411001,
- "versionName": "4.1.1 · icon 1",
- "url": "https://github.com/Sheikhnadeem123/Raitmo-apk/releases/download/raitmo-store-files/NadyMods-411001-bab1bf1bbc.apk",
- "sha256": "bab1bf1bbcc1071b4db33120a514baf98bd160fdd30152f72e78ffea7eb64856",
- "size": 6038871,
+ "versionCode": 420001,
+ "versionName": "4.2.0 · icon 1",
+ "url": "https://github.com/Sheikhnadeem123/Raitmo-apk/releases/download/raitmo-store-files/NadyMods-420001-7a83b5f2db.apk",
+ "sha256": "7a83b5f2db8d23f1ce53945125b0ff0324a0efdb4c9f88e903eec89b8407f483",
+ "size": 6047063,
  "logo": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/media/32cace3369a5dd60c25c.jpg",
- "publishedAt": "2026-12-06T12:32:43.535Z",
+ "publishedAt": "2026-12-06T12:50:26.713Z",
  "notes": "New NadyMods app icon from the store owner."
 }
