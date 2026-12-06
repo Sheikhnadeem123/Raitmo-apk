@@ -1,5 +1,5 @@
 {
- "version": "3.0.10",
+ "version": "3.0.11",
  "updatedAt": "2026-12-06",
  "name": "NadyMods",
  "tagline": "Premium mods & apps",
@@ -111,13 +111,13 @@
    ],
    "mirrors": [
     {
-     "label": "Raitmo Cloud",
+     "label": "LINK 1",
      "url": "https://link.vipshort.in/1PXxuVb6",
      "region": "Global",
      "verified": true
     },
     {
-     "label": "Primary HTTPS mirror",
+     "label": "LINK 2",
      "url": "https://link.vipshort.in/1PXxuVb6",
      "region": "Global",
      "verified": true
@@ -252,5 +252,5 @@
    ]
   }
  ],
- "publishedAt": "2026-12-06T11:46:42.776Z"
+ "publishedAt": "2026-12-06T12:02:27.902Z"
 }
