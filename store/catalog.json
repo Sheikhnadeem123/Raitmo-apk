@@ -1,0 +1,137 @@
+{
+ "version": "3.0.2",
+ "updatedAt": "2026-12-06",
+ "name": "NadyMods",
+ "tagline": "Premium mods & apps",
+ "sourceUrl": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/catalog.json",
+ "branding": {
+  "storeName": "NadyMods",
+  "tagline": "Premium mods & apps",
+  "logoUrl": "",
+  "accent": "#7c6cff",
+  "contactEmail": "curators@raitmo.store",
+  "splashTagline": "PREMIUM MODS & APPS",
+  "downloadMode": "external"
+ },
+ "categories": [
+  {
+   "id": "apps",
+   "name": "All apps",
+   "description": "Everything in the store",
+   "glyph": "sparkles",
+   "accent": "#7c6cff"
+  },
+  {
+   "id": "mods",
+   "name": "Mods",
+   "description": "Modded apps and premium unlocks",
+   "glyph": "sparkles",
+   "accent": "#a855f7"
+  },
+  {
+   "id": "games",
+   "name": "Games",
+   "description": "Games and modded games",
+   "glyph": "gamepad",
+   "accent": "#ef4444"
+  },
+  {
+   "id": "tools",
+   "name": "Tools",
+   "description": "Utilities that do real work",
+   "glyph": "tools",
+   "accent": "#3b82f6"
+  },
+  {
+   "id": "communication",
+   "name": "Communication",
+   "description": "Apps for talking to your people",
+   "glyph": "users",
+   "accent": "#10b981"
+  },
+  {
+   "id": "security",
+   "name": "Security",
+   "description": "Privacy and protection",
+   "glyph": "security",
+   "accent": "#8b5cf6"
+  },
+  {
+   "id": "entertainment",
+   "name": "Entertainment",
+   "description": "Watch, listen, and explore",
+   "glyph": "play",
+   "accent": "#f97316"
+  },
+  {
+   "id": "utilities",
+   "name": "Utilities",
+   "description": "The quiet daily essentials",
+   "glyph": "tools",
+   "accent": "#06b6d4"
+  }
+ ],
+ "banners": [],
+ "collections": [],
+ "apps": [
+  {
+   "id": "capcut-premium",
+   "name": "Capcut Premium",
+   "packageName": "com.openai.chatgpt",
+   "developer": "NadyMods",
+   "tagline": "Best For Video Editing ",
+   "description": "🌟 Premium Unlocked \n🌟 All Effects Working \n🌟 Templates Working \n🌟 Works Without VPN\n",
+   "category": "Mods",
+   "kind": "app",
+   "versionName": "20.0.0",
+   "versionCode": 1,
+   "sizeMB": 28.82,
+   "minAndroid": "Android 8.0+",
+   "updatedAt": "2026-12-06",
+   "releaseDate": "2026-12-06",
+   "glyph": "sparkles",
+   "accent": "#7c6cff",
+   "accentSoft": "#7c6cff22",
+   "rating": 0,
+   "ratingsCount": 0,
+   "downloads": 0,
+   "featured": false,
+   "trending": false,
+   "recommended": false,
+   "editorsChoice": false,
+   "published": true,
+   "order": 1,
+   "directDownload": true,
+   "whatsNew": "Initial release.",
+   "features": [],
+   "tags": [],
+   "screenshots": [],
+   "mirrors": [
+    {
+     "label": "Raitmo Cloud",
+     "url": "https://github.com/Sheikhnadeem123/Raitmo-apk/releases/download/raitmo-store-files/com.openai.chatgpt-2610423-1381cc9340.apk",
+     "region": "Global",
+     "verified": true
+    },
+    {
+     "label": "Primary HTTPS mirror",
+     "url": "https://link.vipshort.in/1PXxuVb6",
+     "region": "Global",
+     "verified": true
+    }
+   ],
+   "sha256": "1381cc9340e9ddb6b37ebc8faf26bfdca5b8c9cd9ba7cb81540950187d39b1c8",
+   "changelog": [
+    {
+     "version": "20.0.0",
+     "date": "2026-12-06",
+     "notes": [
+      "Initial release."
+     ]
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/media/694b32e418aa173ee3be.png"
+  }
+ ],
+ "publishedAt": "2026-12-06T11:05:47.233Z"
+}
