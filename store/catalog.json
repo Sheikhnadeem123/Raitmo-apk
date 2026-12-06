@@ -1,5 +1,5 @@
 {
- "version": "3.0.4",
+ "version": "3.0.5",
  "updatedAt": "2026-12-06",
  "name": "NadyMods",
  "tagline": "Premium mods & apps",
@@ -252,7 +252,7 @@
   },
   {
    "id": "u-movies",
-   "name": "U Movies",
+   "name": "U Movies Premium",
    "packageName": "store.raitmo.umovies",
    "developer": "NadyMods",
    "tagline": "Premium Unlocked",
@@ -303,12 +303,11 @@
      "version": "1.0.0",
      "date": "2026-12-06",
      "notes": [
-      "Published from the owner workspace.",
-      "Download redirects to the owner’s HTTPS link."
+      "First release published from the NadyMods owner workspace."
      ]
     }
    ]
   }
  ],
- "publishedAt": "2026-12-06T17:58:08.442Z"
+ "publishedAt": "2026-12-06T17:58:35.336Z"
 }
