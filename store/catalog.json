@@ -1,15 +1,16 @@
 {
- "version": "3.0.11",
+ "version": "3.0.20",
  "updatedAt": "2026-12-06",
- "name": "NadyMods",
- "tagline": "Premium mods & apps",
+ "name": "Raitmo App Store",
+ "tagline": "Premium Android apps. Real official links.",
  "sourceUrl": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/catalog.json",
  "branding": {
-  "storeName": "NadyMods",
-  "tagline": "Premium mods & apps",
-  "accent": "#7c6cff",
+  "storeName": "Raitmo App Store",
+  "tagline": "Premium Android apps. Real official links.",
+  "logoUrl": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/media/32cace3369a5dd60c25c.jpg",
+  "accent": "#cef56e",
   "contactEmail": "curators@raitmo.store",
-  "splashTagline": "PREMIUM MODS & APPS",
+  "splashTagline": "PREMIUM APPS. REAL LINKS.",
   "downloadMode": "external"
  },
  "categories": [
@@ -18,141 +19,117 @@
    "name": "All apps",
    "description": "Everything in the store",
    "glyph": "sparkles",
-   "accent": "#7c6cff"
-  },
-  {
-   "id": "mods",
-   "name": "Mods",
-   "description": "Modded apps and premium unlocks",
-   "glyph": "sparkles",
-   "accent": "#a855f7"
-  },
-  {
-   "id": "games",
-   "name": "Games",
-   "description": "Games and modded games",
-   "glyph": "gamepad",
-   "accent": "#ef4444"
+   "accent": "#cef56e"
   },
   {
    "id": "tools",
    "name": "Tools",
    "description": "Utilities that do real work",
    "glyph": "tools",
-   "accent": "#3b82f6"
+   "accent": "#b6ff82"
   },
   {
    "id": "communication",
    "name": "Communication",
    "description": "Apps for talking to your people",
    "glyph": "users",
-   "accent": "#10b981"
+   "accent": "#9ff0cf"
   },
   {
    "id": "security",
    "name": "Security",
    "description": "Privacy and protection",
    "glyph": "security",
-   "accent": "#8b5cf6"
+   "accent": "#d7ff72"
   },
   {
    "id": "entertainment",
    "name": "Entertainment",
    "description": "Watch, listen, and explore",
    "glyph": "play",
-   "accent": "#f97316"
+   "accent": "#ffb36a"
   },
   {
    "id": "utilities",
    "name": "Utilities",
    "description": "The quiet daily essentials",
    "glyph": "tools",
-   "accent": "#06b6d4"
+   "accent": "#78d6d1"
   }
  ],
  "banners": [],
  "collections": [],
  "apps": [
   {
-   "id": "capcut-premium",
-   "name": "Capcut Premium",
-   "packageName": "com.lemon",
-   "developer": "NadyMods",
-   "tagline": "Best For Video Editing ",
-   "description": "🌟 Premium Unlocked \n🌟 All Effects Working \n🌟 Templates Working \n🌟 Works Without VPN\n",
-   "category": "Mods",
+   "id": "bridge",
+   "name": "Bridge",
+   "packageName": "com.umovies.bridge",
+   "developer": "Umar77",
+   "tagline": "An Android app published by the store owner.",
+   "description": "A real Android application published through the Raitmo owner workspace.\n\nThe APK was uploaded manually, its checksum was calculated locally, and the download is served from the owner’s device. Verify the file and trust the publisher before installing.",
+   "category": "Tools",
    "kind": "app",
-   "versionName": "20.0.0",
-   "versionCode": 1,
-   "sizeMB": 250,
+   "versionName": "2.0.174",
+   "versionCode": 186,
+   "sizeMB": 9.61,
    "minAndroid": "Android 8.0+",
-   "updatedAt": "2026-12-06",
-   "releaseDate": "2026-12-06",
-   "icon": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/media/694b32e418aa173ee3be.png",
+   "updatedAt": "2026-12-02",
+   "releaseDate": "2026-12-02",
    "glyph": "sparkles",
-   "accent": "#7c6cff",
-   "accentSoft": "#7c6cff22",
+   "accent": "#cef56e",
+   "accentSoft": "#cef56e22",
    "rating": 0,
    "ratingsCount": 0,
    "downloads": 0,
-   "featured": false,
+   "featured": true,
    "trending": false,
-   "recommended": false,
+   "recommended": true,
    "editorsChoice": false,
-   "published": true,
+   "published": false,
    "order": 1,
    "directDownload": true,
-   "whatsNew": "Initial release.",
-   "features": [],
-   "tags": [],
-   "screenshots": [
-    "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/media/255f101afe919ec91187.jpg",
-    "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/media/57d2c9ad0d8650399a0f.jpg"
+   "whatsNew": "First release published from the Raitmo owner workspace.",
+   "features": [
+    "Published by the store owner",
+    "Real download source attached",
+    "No Raitmo account required"
    ],
-   "mirrors": [
-    {
-     "label": "LINK 1",
-     "url": "https://link.vipshort.in/1PXxuVb6",
-     "region": "Global",
-     "verified": true
-    },
-    {
-     "label": "LINK 2",
-     "url": "https://link.vipshort.in/1PXxuVb6",
-     "region": "Global",
-     "verified": true
-    }
+   "tags": [
+    "Tools",
+    "Owner published"
    ],
-   "sha256": "1381cc9340e9ddb6b37ebc8faf26bfdca5b8c9cd9ba7cb81540950187d39b1c8",
+   "screenshots": [],
+   "mirrors": [],
+   "sha256": "011ace57fdbb508155dfe188b027559167ecbd68243d158edb6174864ed6441f",
    "changelog": [
     {
-     "version": "20.0.0",
-     "date": "2026-12-06",
+     "version": "2.0.174",
+     "date": "2026-12-02",
      "notes": [
-      "Initial release."
+      "Published from the owner workspace.",
+      "Download served from the uploaded APK library."
      ]
     }
    ]
   },
   {
-   "id": "youtube",
-   "name": "YouTube Premium",
-   "packageName": "com.youtube",
-   "developer": "NadyMods",
-   "tagline": "Premium Unlocked",
-   "description": "🌟 Premium Unlocked \n🌟 All Ads Removed",
-   "category": "Entertainment",
+   "id": "nady-mods-apk",
+   "name": "Nady Mods apk",
+   "packageName": "com.raitmo.store",
+   "developer": "Nadymods",
+   "tagline": "An Android app published by the store owner.",
+   "description": "A real Android application published through the NadyMods owner workspace.\n\nThe APK was uploaded manually, its checksum was calculated locally, and the download is served from the owner’s device. Verify the file and trust the publisher before installing.",
+   "category": "Tools",
    "kind": "app",
-   "versionName": "1.0.0",
-   "versionCode": 1,
-   "sizeMB": 1,
+   "versionName": "4.0.0",
+   "versionCode": 400,
+   "sizeMB": 3.47,
    "minAndroid": "Android 8.0+",
    "updatedAt": "2026-12-06",
    "releaseDate": "2026-12-06",
-   "icon": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/media/b3d8576138e0e27a1472.png",
    "glyph": "sparkles",
-   "accent": "#7c6cff",
-   "accentSoft": "#7c6cff22",
+   "accent": "#0dbd8b",
+   "accentSoft": "#0dbd8b22",
    "rating": 0,
    "ratingsCount": 0,
    "downloads": 0,
@@ -170,79 +147,21 @@
     "No NadyMods account required"
    ],
    "tags": [
-    "Entertainment",
+    "Tools",
     "Owner published"
    ],
    "screenshots": [],
    "mirrors": [
     {
      "label": "Owner download / redirect link",
-     "url": "https://link.vipshort.in/m0r4OOs",
+     "url": "https://link.vipshort.in/1PXxuVb6",
      "region": "Owner source",
      "verified": true
     }
    ],
    "changelog": [
     {
-     "version": "1.0.0",
-     "date": "2026-12-06",
-     "notes": [
-      "First release published from the NadyMods owner workspace."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "physics-wallah",
-   "name": "Physics Wallah",
-   "packageName": "store.raitmo.physicswallah",
-   "developer": "NadyMods",
-   "tagline": "Premium Unlocked",
-   "description": "🌟 Premium Unlocked \n🌟 Works Without Login",
-   "category": "Entertainment",
-   "kind": "app",
-   "versionName": "1.0.0",
-   "versionCode": 1,
-   "sizeMB": 1,
-   "minAndroid": "Android 8.0+",
-   "updatedAt": "2026-12-06",
-   "releaseDate": "2026-12-06",
-   "icon": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/media/504bd4947d30e3ebd521.png",
-   "glyph": "sparkles",
-   "accent": "#7c6cff",
-   "accentSoft": "#7c6cff22",
-   "rating": 0,
-   "ratingsCount": 0,
-   "downloads": 0,
-   "featured": true,
-   "trending": false,
-   "recommended": true,
-   "editorsChoice": false,
-   "published": true,
-   "order": 3,
-   "directDownload": true,
-   "whatsNew": "First release published from the NadyMods owner workspace.",
-   "features": [
-    "Published by the store owner",
-    "Real download source attached",
-    "No NadyMods account required"
-   ],
-   "tags": [
-    "Entertainment",
-    "Owner published"
-   ],
-   "screenshots": [],
-   "mirrors": [
-    {
-     "label": "Owner download / redirect link",
-     "url": "https://link.vipshort.in/EybTpiWi",
-     "region": "Owner source",
-     "verified": true
-    }
-   ],
-   "changelog": [
-    {
-     "version": "1.0.0",
+     "version": "4.0.0",
      "date": "2026-12-06",
      "notes": [
       "Published from the owner workspace.",
@@ -252,5 +171,5 @@
    ]
   }
  ],
- "publishedAt": "2026-12-06T12:02:27.902Z"
+ "publishedAt": "2026-12-06T12:30:38.188Z"
 }
