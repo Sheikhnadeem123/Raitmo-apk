@@ -1,5 +1,5 @@
 {
- "version": "3.0.3",
+ "version": "3.0.4",
  "updatedAt": "2026-12-06",
  "name": "NadyMods",
  "tagline": "Premium mods & apps",
@@ -249,7 +249,66 @@
      ]
     }
    ]
+  },
+  {
+   "id": "u-movies",
+   "name": "U Movies",
+   "packageName": "store.raitmo.umovies",
+   "developer": "NadyMods",
+   "tagline": "Premium Unlocked",
+   "description": "🌟 Premium Unlocked \n🌟 All Ads Removed",
+   "category": "Entertainment",
+   "kind": "app",
+   "versionName": "1.0.0",
+   "versionCode": 1,
+   "sizeMB": 1,
+   "minAndroid": "Android 8.0+",
+   "updatedAt": "2026-12-06",
+   "releaseDate": "2026-12-06",
+   "icon": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/media/c33ca8f92958324609c7.png",
+   "glyph": "sparkles",
+   "accent": "#7c6cff",
+   "accentSoft": "#7c6cff22",
+   "rating": 0,
+   "ratingsCount": 0,
+   "downloads": 0,
+   "featured": true,
+   "trending": false,
+   "recommended": true,
+   "editorsChoice": false,
+   "published": true,
+   "order": 4,
+   "directDownload": true,
+   "whatsNew": "First release published from the NadyMods owner workspace.",
+   "features": [
+    "Published by the store owner",
+    "Real download source attached",
+    "No NadyMods account required"
+   ],
+   "tags": [
+    "Entertainment",
+    "Owner published"
+   ],
+   "screenshots": [],
+   "mirrors": [
+    {
+     "label": "Owner download / redirect link",
+     "url": "https://link.vipshort.in/gafWM",
+     "region": "Owner source",
+     "verified": true
+    }
+   ],
+   "changelog": [
+    {
+     "version": "1.0.0",
+     "date": "2026-12-06",
+     "notes": [
+      "Published from the owner workspace.",
+      "Download redirects to the owner’s HTTPS link."
+     ]
+    }
+   ]
   }
  ],
- "publishedAt": "2026-12-06T15:25:04.782Z"
+ "publishedAt": "2026-12-06T17:58:08.442Z"
 }
