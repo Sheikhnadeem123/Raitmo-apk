@@ -1,5 +1,5 @@
 {
- "version": "3.0.21",
+ "version": "3.0.22",
  "updatedAt": "2026-12-06",
  "name": "Raitmo App Store",
  "tagline": "Premium Android apps. Real official links.",
@@ -169,7 +169,66 @@
      ]
     }
    ]
+  },
+  {
+   "id": "capcut-premium",
+   "name": "Capcut Premium",
+   "packageName": "store.raitmo.capcutpremium",
+   "developer": "NadyMods",
+   "tagline": "Premium Unlocked",
+   "description": "🌟 Premium Unlocked \n🌟 All Effects Working \n🌟 All Templates Working",
+   "category": "Tools",
+   "kind": "app",
+   "versionName": "20.0.0",
+   "versionCode": 1,
+   "sizeMB": 1,
+   "minAndroid": "Android 8.0+",
+   "updatedAt": "2026-12-06",
+   "releaseDate": "2026-12-06",
+   "icon": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/media/694b32e418aa173ee3be.png",
+   "glyph": "sparkles",
+   "accent": "#cef56e",
+   "accentSoft": "#cef56e22",
+   "rating": 0,
+   "ratingsCount": 0,
+   "downloads": 0,
+   "featured": true,
+   "trending": false,
+   "recommended": true,
+   "editorsChoice": false,
+   "published": true,
+   "order": 3,
+   "directDownload": true,
+   "whatsNew": "First release published from the NadyMods owner workspace.",
+   "features": [
+    "Published by the store owner",
+    "Real download source attached",
+    "No NadyMods account required"
+   ],
+   "tags": [
+    "Tools",
+    "Owner published"
+   ],
+   "screenshots": [],
+   "mirrors": [
+    {
+     "label": "Owner download / redirect link",
+     "url": "https://link.vipshort.in/1PXxuVb6",
+     "region": "Owner source",
+     "verified": true
+    }
+   ],
+   "changelog": [
+    {
+     "version": "20.0.0",
+     "date": "2026-12-06",
+     "notes": [
+      "Published from the owner workspace.",
+      "Download redirects to the owner’s HTTPS link."
+     ]
+    }
+   ]
   }
  ],
- "publishedAt": "2026-12-06T12:32:32.309Z"
+ "publishedAt": "2026-12-06T12:50:17.851Z"
 }
