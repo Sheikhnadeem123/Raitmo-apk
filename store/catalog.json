@@ -1,5 +1,5 @@
 {
- "version": "3.0.32",
+ "version": "3.0.33",
  "updatedAt": "2026-12-07",
  "name": "NadyMods",
  "tagline": "Premium mods & apps",
@@ -200,7 +200,7 @@
    "kind": "app",
    "versionName": "1.0.0",
    "versionCode": 1,
-   "sizeMB": 1,
+   "sizeMB": 60,
    "minAndroid": "Android 8.0+",
    "updatedAt": "2026-12-07",
    "releaseDate": "2026-12-06",
@@ -1070,5 +1070,5 @@
    ]
   }
  ],
- "publishedAt": "2026-12-07T06:32:22.692Z"
+ "publishedAt": "2026-12-07T06:37:39.135Z"
 }
