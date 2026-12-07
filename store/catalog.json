@@ -1,5 +1,5 @@
 {
- "version": "3.0.28",
+ "version": "3.0.29",
  "updatedAt": "2026-12-07",
  "name": "NadyMods",
  "tagline": "Premium mods & apps",
@@ -782,7 +782,7 @@
    "kind": "app",
    "versionName": "1.0.0",
    "versionCode": 1,
-   "sizeMB": 1,
+   "sizeMB": 8,
    "minAndroid": "Android 8.0+",
    "updatedAt": "2026-12-07",
    "releaseDate": "2026-12-07",
@@ -824,8 +824,7 @@
      "version": "1.0.0",
      "date": "2026-12-07",
      "notes": [
-      "Published from the owner workspace.",
-      "Download redirects to the owner’s HTTPS link."
+      "First release published from the NadyMods owner workspace."
      ]
     }
    ]
@@ -889,5 +888,5 @@
    ]
   }
  ],
- "publishedAt": "2026-12-07T06:17:54.739Z"
+ "publishedAt": "2026-12-07T06:18:10.748Z"
 }
