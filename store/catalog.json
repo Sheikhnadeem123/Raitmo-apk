@@ -1420,8 +1420,8 @@
    "packageName": "store.raitmo.storymaxpremium",
    "developer": "NadyMods",
    "tagline": "Premium Unlocked",
-   "description": "🌟 Premium Unlocked \n🌟 All Episodes Unlocked",
-   "category": "Tools",
+   "description": "🌟 Premium Unlocked\n🌟 All Episodes Unlocked",
+   "category": "Entertainment",
    "kind": "app",
    "versionName": "1.0.0",
    "versionCode": 1,
@@ -1450,7 +1450,7 @@
     "No NadyMods account required"
    ],
    "tags": [
-    "Tools",
+    "Entertainment",
     "Owner published"
    ],
    "screenshots": [],
@@ -1474,5 +1474,5 @@
    ]
   }
  ],
- "publishedAt": "2026-12-07T14:25:34.981Z"
+ "publishedAt": "2026-12-07T14:27:23.246Z"
 }
