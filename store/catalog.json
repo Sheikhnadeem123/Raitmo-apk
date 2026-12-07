@@ -1,5 +1,5 @@
 {
- "version": "3.0.23",
+ "version": "3.0.24",
  "updatedAt": "2026-12-07",
  "name": "NadyMods",
  "tagline": "Premium mods & apps",
@@ -331,7 +331,7 @@
    "featured": true,
    "trending": false,
    "recommended": true,
-   "editorsChoice": false,
+   "editorsChoice": true,
    "published": true,
    "order": 5,
    "directDownload": true,
@@ -773,5 +773,5 @@
    ]
   }
  ],
- "publishedAt": "2026-12-07T06:12:34.628Z"
+ "publishedAt": "2026-12-07T06:12:48.582Z"
 }
