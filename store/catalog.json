@@ -317,7 +317,7 @@
    "kind": "app",
    "versionName": "1.0.0",
    "versionCode": 1,
-   "sizeMB": 45,
+   "sizeMB": 1,
    "minAndroid": "Android 8.0+",
    "updatedAt": "2026-12-07",
    "releaseDate": "2026-12-06",
@@ -886,7 +886,66 @@
      ]
     }
    ]
+  },
+  {
+   "id": "snapchat-premium",
+   "name": "Snapchat Premium",
+   "packageName": "store.raitmo.snapchatpremium",
+   "developer": "NadyMods",
+   "tagline": "Premium Unlocked",
+   "description": "🌟 Premium Unlocked \n🌟 Ghost 👻 Features Added",
+   "category": "Tools",
+   "kind": "app",
+   "versionName": "1.0.0",
+   "versionCode": 1,
+   "sizeMB": 1,
+   "minAndroid": "Android 8.0+",
+   "updatedAt": "2026-12-07",
+   "releaseDate": "2026-12-07",
+   "icon": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/media/6494a660399ea0ffe52a.png",
+   "glyph": "sparkles",
+   "accent": "#7c6cff",
+   "accentSoft": "#7c6cff22",
+   "rating": 0,
+   "ratingsCount": 0,
+   "downloads": 0,
+   "featured": true,
+   "trending": false,
+   "recommended": true,
+   "editorsChoice": false,
+   "published": true,
+   "order": 15,
+   "directDownload": true,
+   "whatsNew": "First release published from the NadyMods owner workspace.",
+   "features": [
+    "Published by the store owner",
+    "Real download source attached",
+    "No NadyMods account required"
+   ],
+   "tags": [
+    "Tools",
+    "Owner published"
+   ],
+   "screenshots": [],
+   "mirrors": [
+    {
+     "label": "Owner download / redirect link",
+     "url": "https://link.vipshort.in/Ki9aTX",
+     "region": "Owner source",
+     "verified": true
+    }
+   ],
+   "changelog": [
+    {
+     "version": "1.0.0",
+     "date": "2026-12-07",
+     "notes": [
+      "Published from the owner workspace.",
+      "Download redirects to the owner’s HTTPS link."
+     ]
+    }
+   ]
   }
  ],
- "publishedAt": "2026-12-07T06:19:25.013Z"
+ "publishedAt": "2026-12-07T06:20:34.097Z"
 }
