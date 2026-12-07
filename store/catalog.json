@@ -1,5 +1,5 @@
 {
- "version": "3.0.17",
+ "version": "3.0.18",
  "updatedAt": "2026-12-07",
  "name": "NadyMods",
  "tagline": "Premium mods & apps",
@@ -76,7 +76,7 @@
   {
    "id": "capcut-premium",
    "name": "Capcut Premium",
-   "packageName": "store.raitmo.capcutpremium",
+   "packageName": "com.capcutpremium",
    "developer": "NadyMods",
    "tagline": "Premium Unlocked",
    "description": "🌟 Premium Unlocked \n🌟 All Effects Working \n🌟 Templates Working",
@@ -658,5 +658,5 @@
    ]
   }
  ],
- "publishedAt": "2026-12-07T06:06:15.016Z"
+ "publishedAt": "2026-12-07T06:07:09.597Z"
 }
