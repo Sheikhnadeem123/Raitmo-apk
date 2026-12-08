@@ -1,6 +1,6 @@
 {
- "version": "3.0.51",
- "updatedAt": "2026-12-07",
+ "version": "3.0.52",
+ "updatedAt": "2026-12-08",
  "name": "NadyMods",
  "tagline": "Premium mods & apps",
  "sourceUrl": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/catalog.json",
@@ -1530,7 +1530,66 @@
      ]
     }
    ]
+  },
+  {
+   "id": "freedrama",
+   "name": "FreeDrama",
+   "packageName": "store.raitmo.freedrama",
+   "developer": "NadyMods",
+   "tagline": "Premium Unlocked",
+   "description": "🌟 Premium Unlocked \n🌟 All Ads Removed",
+   "category": "Entertainment",
+   "kind": "app",
+   "versionName": "1.0.0",
+   "versionCode": 1,
+   "sizeMB": 1,
+   "minAndroid": "Android 8.0+",
+   "updatedAt": "2026-12-08",
+   "releaseDate": "2026-12-08",
+   "icon": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/media/f29bdf08a3e415856f0c.png",
+   "glyph": "sparkles",
+   "accent": "#7c6cff",
+   "accentSoft": "#7c6cff22",
+   "rating": 0,
+   "ratingsCount": 0,
+   "downloads": 0,
+   "featured": true,
+   "trending": false,
+   "recommended": true,
+   "editorsChoice": false,
+   "published": true,
+   "order": 25,
+   "directDownload": true,
+   "whatsNew": "First release published from the NadyMods owner workspace.",
+   "features": [
+    "Published by the store owner",
+    "Real download source attached",
+    "No NadyMods account required"
+   ],
+   "tags": [
+    "Entertainment",
+    "Owner published"
+   ],
+   "screenshots": [],
+   "mirrors": [
+    {
+     "label": "Owner download / redirect link",
+     "url": "https://link.vipshort.in/4VhCjS",
+     "region": "Owner source",
+     "verified": true
+    }
+   ],
+   "changelog": [
+    {
+     "version": "1.0.0",
+     "date": "2026-12-08",
+     "notes": [
+      "Published from the owner workspace.",
+      "Download redirects to the owner’s HTTPS link."
+     ]
+    }
+   ]
   }
  ],
- "publishedAt": "2026-12-07T14:33:42.294Z"
+ "publishedAt": "2026-12-08T09:32:59.549Z"
 }
