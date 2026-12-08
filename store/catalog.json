@@ -1,5 +1,5 @@
 {
- "version": "3.0.57",
+ "version": "3.0.58",
  "updatedAt": "2026-12-08",
  "name": "NadyMods",
  "tagline": "Premium mods & apps",
@@ -1712,7 +1712,66 @@
      ]
     }
    ]
+  },
+  {
+   "id": "cloudstream-premium",
+   "name": "Cloudstream Premium",
+   "packageName": "store.raitmo.cloudstreampremium",
+   "developer": "NadyMods",
+   "tagline": "Premium Unlocked",
+   "description": "🌟 Premium Unlocked \n🌟 Added : MovieBox , Castle , AnimeSalt  etc",
+   "category": "Tools",
+   "kind": "app",
+   "versionName": "1.0.0",
+   "versionCode": 1,
+   "sizeMB": 1,
+   "minAndroid": "Android 8.0+",
+   "updatedAt": "2026-12-08",
+   "releaseDate": "2026-12-08",
+   "icon": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/media/6d39e0ea781d5ef9fbbe.png",
+   "glyph": "sparkles",
+   "accent": "#7c6cff",
+   "accentSoft": "#7c6cff22",
+   "rating": 0,
+   "ratingsCount": 0,
+   "downloads": 0,
+   "featured": true,
+   "trending": false,
+   "recommended": true,
+   "editorsChoice": false,
+   "published": true,
+   "order": 28,
+   "directDownload": true,
+   "whatsNew": "First release published from the NadyMods owner workspace.",
+   "features": [
+    "Published by the store owner",
+    "Real download source attached",
+    "No NadyMods account required"
+   ],
+   "tags": [
+    "Tools",
+    "Owner published"
+   ],
+   "screenshots": [],
+   "mirrors": [
+    {
+     "label": "Owner download / redirect link",
+     "url": "https://link.vipshort.in/a7a8tiCk",
+     "region": "Owner source",
+     "verified": true
+    }
+   ],
+   "changelog": [
+    {
+     "version": "1.0.0",
+     "date": "2026-12-08",
+     "notes": [
+      "Published from the owner workspace.",
+      "Download redirects to the owner’s HTTPS link."
+     ]
+    }
+   ]
   }
  ],
- "publishedAt": "2026-12-08T09:48:15.511Z"
+ "publishedAt": "2026-12-08T09:53:48.805Z"
 }
