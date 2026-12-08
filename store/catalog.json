@@ -1724,7 +1724,7 @@
    "kind": "app",
    "versionName": "1.0.0",
    "versionCode": 1,
-   "sizeMB": 30,
+   "sizeMB": 1,
    "minAndroid": "Android 8.0+",
    "updatedAt": "2026-12-08",
    "releaseDate": "2026-12-08",
@@ -1766,7 +1766,8 @@
      "version": "1.0.0",
      "date": "2026-12-08",
      "notes": [
-      "First release published from the NadyMods owner workspace."
+      "Published from the owner workspace.",
+      "Download redirects to the owner’s HTTPS link."
      ]
     }
    ]
@@ -1782,7 +1783,7 @@
    "kind": "app",
    "versionName": "1.0.0",
    "versionCode": 1,
-   "sizeMB": 1,
+   "sizeMB": 53,
    "minAndroid": "Android 8.0+",
    "updatedAt": "2026-12-08",
    "releaseDate": "2026-12-08",
@@ -1824,12 +1825,11 @@
      "version": "1.0.0",
      "date": "2026-12-08",
      "notes": [
-      "Published from the owner workspace.",
-      "Download redirects to the owner’s HTTPS link."
+      "First release published from the NadyMods owner workspace."
      ]
     }
    ]
   }
  ],
- "publishedAt": "2026-12-08T09:58:26.129Z"
+ "publishedAt": "2026-12-08T09:59:45.631Z"
 }
