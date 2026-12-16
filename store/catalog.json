@@ -1,5 +1,5 @@
 {
- "version": "3.0.71",
+ "version": "3.0.72",
  "updatedAt": "2026-12-16",
  "name": "NadyMods",
  "tagline": "Premium mods & apps",
@@ -2129,9 +2129,9 @@
    "description": "🌟 Premium Unlocked \n🌟 All Ads Removed",
    "category": "Tools",
    "kind": "app",
-   "versionName": "1.0.0",
+   "versionName": "11.0",
    "versionCode": 1,
-   "sizeMB": 1,
+   "sizeMB": 26.5,
    "minAndroid": "Android 8.0+",
    "updatedAt": "2026-12-16",
    "releaseDate": "2026-12-16",
@@ -2170,6 +2170,13 @@
    ],
    "changelog": [
     {
+     "version": "11.0",
+     "date": "2026-12-16",
+     "notes": [
+      "First release published from the NadyMods owner workspace."
+     ]
+    },
+    {
      "version": "1.0.0",
      "date": "2026-12-16",
      "notes": [
@@ -2180,5 +2187,5 @@
    ]
   }
  ],
- "publishedAt": "2026-12-16T09:00:53.365Z"
+ "publishedAt": "2026-12-16T09:02:11.145Z"
 }
