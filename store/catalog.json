@@ -1,6 +1,6 @@
 {
- "version": "3.0.72",
- "updatedAt": "2026-12-16",
+ "version": "3.0.73",
+ "updatedAt": "2026-12-19",
  "name": "NadyMods",
  "tagline": "Premium mods & apps",
  "sourceUrl": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/catalog.json",
@@ -2185,7 +2185,66 @@
      ]
     }
    ]
+  },
+  {
+   "id": "kuku-tv-premium",
+   "name": "Kuku TV  Premium",
+   "packageName": "store.raitmo.kukutvpremium",
+   "developer": "NadyMods",
+   "tagline": "Premium Unlocked",
+   "description": "🔘 Premium Unlocked \n🔘 All Series Unlocked",
+   "category": "Entertainment",
+   "kind": "app",
+   "versionName": "1.0.0",
+   "versionCode": 1,
+   "sizeMB": 1,
+   "minAndroid": "Android 8.0+",
+   "updatedAt": "2026-12-19",
+   "releaseDate": "2026-12-19",
+   "icon": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/media/d4e1d45058dfeb781107.png",
+   "glyph": "sparkles",
+   "accent": "#7c6cff",
+   "accentSoft": "#7c6cff22",
+   "rating": 0,
+   "ratingsCount": 0,
+   "downloads": 0,
+   "featured": true,
+   "trending": false,
+   "recommended": true,
+   "editorsChoice": false,
+   "published": true,
+   "order": 35,
+   "directDownload": true,
+   "whatsNew": "First release published from the NadyMods owner workspace.",
+   "features": [
+    "Published by the store owner",
+    "Real download source attached",
+    "No NadyMods account required"
+   ],
+   "tags": [
+    "Entertainment",
+    "Owner published"
+   ],
+   "screenshots": [],
+   "mirrors": [
+    {
+     "label": "Owner download / redirect link",
+     "url": "https://link.vipshort.in/a5lM",
+     "region": "Owner source",
+     "verified": true
+    }
+   ],
+   "changelog": [
+    {
+     "version": "1.0.0",
+     "date": "2026-12-19",
+     "notes": [
+      "Published from the owner workspace.",
+      "Download redirects to the owner’s HTTPS link."
+     ]
+    }
+   ]
   }
  ],
- "publishedAt": "2026-12-16T09:02:11.145Z"
+ "publishedAt": "2026-12-19T16:11:02.586Z"
 }
