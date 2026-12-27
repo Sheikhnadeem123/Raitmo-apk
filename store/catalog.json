@@ -1,6 +1,6 @@
 {
- "version": "3.0.75",
- "updatedAt": "2026-12-26",
+ "version": "3.0.76",
+ "updatedAt": "2026-12-27",
  "name": "NadyMods",
  "tagline": "Premium mods & apps",
  "sourceUrl": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/catalog.json",
@@ -324,7 +324,7 @@
    "versionCode": 1,
    "sizeMB": 20,
    "minAndroid": "Android 8.0+",
-   "updatedAt": "2026-12-26",
+   "updatedAt": "2026-12-27",
    "releaseDate": "2026-12-06",
    "icon": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/media/326f8362d0717ebbd62b.png",
    "glyph": "sparkles",
@@ -354,7 +354,7 @@
    "mirrors": [
     {
      "label": "Owner download / redirect link",
-     "url": "https://link.vipshort.in/cXkw",
+     "url": "https://link.vipshort.in/sDQJ",
      "region": "Owner source",
      "verified": true
     }
@@ -362,7 +362,7 @@
    "changelog": [
     {
      "version": "1.0.0",
-     "date": "2026-12-26",
+     "date": "2026-12-27",
      "notes": [
       "First release published from the NadyMods owner workspace."
      ]
@@ -2246,5 +2246,5 @@
    ]
   }
  ],
- "publishedAt": "2026-12-26T03:42:11.362Z"
+ "publishedAt": "2026-12-27T05:17:52.977Z"
 }
