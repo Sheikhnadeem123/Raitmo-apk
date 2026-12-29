@@ -1,5 +1,5 @@
 {
- "version": "3.0.78",
+ "version": "3.0.79",
  "updatedAt": "2026-12-29",
  "name": "NadyMods",
  "tagline": "Premium mods & apps",
@@ -2244,7 +2244,66 @@
      ]
     }
    ]
+  },
+  {
+   "id": "castle-premium",
+   "name": "Castle Premium",
+   "packageName": "store.raitmo.castlepremium",
+   "developer": "NadyMods",
+   "tagline": "Premium Unlocked",
+   "description": "🔘 Premium Unlocked \n🔘 All Ads Removed",
+   "category": "Entertainment",
+   "kind": "app",
+   "versionName": "2.1.4",
+   "versionCode": 1,
+   "sizeMB": 1,
+   "minAndroid": "Android 8.0+",
+   "updatedAt": "2026-12-29",
+   "releaseDate": "2026-12-29",
+   "icon": "https://raw.githubusercontent.com/Sheikhnadeem123/Raitmo-apk/main/store/media/1dae5f9ac754925d57f1.png",
+   "glyph": "sparkles",
+   "accent": "#7c6cff",
+   "accentSoft": "#7c6cff22",
+   "rating": 0,
+   "ratingsCount": 0,
+   "downloads": 0,
+   "featured": true,
+   "trending": false,
+   "recommended": true,
+   "editorsChoice": false,
+   "published": true,
+   "order": 36,
+   "directDownload": true,
+   "whatsNew": "First release published from the NadyMods owner workspace.",
+   "features": [
+    "Published by the store owner",
+    "Real download source attached",
+    "No NadyMods account required"
+   ],
+   "tags": [
+    "Entertainment",
+    "Owner published"
+   ],
+   "screenshots": [],
+   "mirrors": [
+    {
+     "label": "Owner download / redirect link",
+     "url": "https://link.vipshort.in/ZeEqAzT",
+     "region": "Owner source",
+     "verified": true
+    }
+   ],
+   "changelog": [
+    {
+     "version": "2.1.4",
+     "date": "2026-12-29",
+     "notes": [
+      "Published from the owner workspace.",
+      "Download redirects to the owner’s HTTPS link."
+     ]
+    }
+   ]
   }
  ],
- "publishedAt": "2026-12-29T08:51:43.580Z"
+ "publishedAt": "2026-12-29T11:29:27.579Z"
 }
